@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contoh HTML Sederhana</title>
+</head>
+<body>
+    <h1>Halo, Selamat Datang!</h1>
+    <p>Ini adalah contoh halaman web menggunakan <b>HTML</b>.</p>
+    
+    <h2>Gambar Contoh</h2>
+    <img src="https://via.placeholder.com/200" alt="Contoh Gambar">
+
+    <h2>Daftar Aktivitas</h2>
+    <ul>
+        <li>Belajar HTML</li>
+        <li>Belajar CSS</li>
+        <li>Belajar JavaScript</li>
+    </ul>
+
+    <h2>Kunjungi Website</h2>
+    <p>Klik link berikut untuk ke <a href="https://www.google.com" target="_blank">Google</a>.</p>
+</body>
+</html>
